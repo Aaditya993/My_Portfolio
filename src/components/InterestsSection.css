@@ -1,0 +1,89 @@
+.interests-section {
+  padding: 5rem 2.5rem;
+  border-top: 1px solid var(--border);
+}
+
+.interests-section__header {
+  display: flex;
+  align-items: baseline;
+  gap: 1.5rem;
+  margin-bottom: 3rem;
+}
+
+.interests-section__label {
+  font-size: 0.68rem;
+  letter-spacing: 0.1em;
+  color: var(--ink-muted);
+  text-transform: uppercase;
+}
+
+.interests-section__title {
+  font-family: var(--font-display);
+  font-size: clamp(1.6rem, 3vw, 2.4rem);
+  font-weight: 700;
+  font-style: italic;
+}
+
+.interests-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1px;
+  border: 1px solid var(--border);
+}
+
+.interest-card {
+  padding: 2.5rem 2rem;
+  border: none;
+  border-right: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  transition: background 0.3s ease;
+}
+
+.interest-card:hover {
+  background: rgba(26, 26, 24, 0.05);
+}
+
+.interest-card:nth-child(even) {
+  border-right: none;
+}
+
+.interest-card:nth-last-child(-n+2) {
+  border-bottom: none;
+}
+
+.interest-card__title {
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-bottom: 0.8rem;
+  line-height: 1.2;
+}
+
+.interest-card__desc {
+  font-family: var(--font-display);
+  font-size: 0.88rem;
+  color: var(--ink-muted);
+  line-height: 1.65;
+}
+
+@media (max-width: 600px) {
+  .interests-section {
+    padding: 3.5rem 1.5rem;
+  }
+
+  .interests-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .interest-card {
+    border-right: none;
+  }
+
+  .interest-card:nth-last-child(1) {
+    border-bottom: none;
+  }
+
+  .interest-card:nth-last-child(2) {
+    border-bottom: 1px solid var(--border);
+  }
+}

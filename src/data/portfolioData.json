@@ -1,0 +1,149 @@
+{
+  "personal": {
+    "name": "Aaditya Bhosale",
+    "firstName": "Aaditya",
+    "lastName": "Bhosale",
+    "tagline": "BTech Student. Creative Mind. Curious Soul.",
+    "location": "Nerul, Navi Mumbai",
+    "bio1": "I'm a BTech first-year student at ITM Skills University with a passion for design, storytelling, and ideas that matter. I blend technical curiosity with a deep love for art, philosophy, and culture.",
+    "bio2": "From motion graphics and video editing to bioinformatics programs, I work across disciplines. I'm equally at home debating Stoic philosophy as I am editing a cinematic reel or pitching a startup idea.",
+    "footnote": "Bhosale (bho-sa-le) — a name rooted in the proud Maratha legacy."
+  },
+  "education": [
+    {
+      "id": 1,
+      "degree": "B.Tech — First Year",
+      "institution": "ITM Skills University",
+      "year": "2024 – Present",
+      "description": "Currently pursuing engineering with a focus on blending technology with creative disciplines."
+    },
+    {
+      "id": 2,
+      "degree": "11th & 12th Std — Science",
+      "institution": "D.G. Ruparel College of Arts, Science & Commerce",
+      "year": "2022 – 2024",
+      "description": "Completed higher secondary education at one of Mumbai's most prestigious colleges."
+    },
+    {
+      "id": 3,
+      "degree": "Schooling",
+      "institution": "Sharadashram Vidyamandir, Dadar",
+      "year": "Until 2022",
+      "description": "Built a strong academic and cultural foundation at this renowned institution in Dadar."
+    }
+  ],
+  "skills": [
+    { "id": 1, "name": "Video Editing", "years": "4 Years", "tools": "Premiere Pro, DaVinci" },
+    { "id": 2, "name": "Motion Graphics", "tools": "After Effects", "years": "2+ Years" },
+    { "id": 3, "name": "Graphic Design", "tools": "Canva, Photoshop", "years": "3 Years" },
+    { "id": 4, "name": "Python Programming", "tools": "Bioinformatics", "years": "Beginner" },
+    { "id": 5, "name": "Philosophy", "tools": "Eastern & Western", "years": "Self-Studied" },
+    { "id": 6, "name": "Indian History & Architecture", "tools": "Temple, Cave, Sculpture", "years": "2+ Years" }
+  ],
+  "works": [
+    {
+      "id": 1,
+      "title": "Bioinformatics Programs",
+      "category": "01/CODE",
+      "description": "Basic Python programs developed for bioinformatics — exploring the intersection of biology and computation. A curious first step into scientific programming.",
+      "tags": ["Python", "Bioinformatics", "Science"],
+      "year": "2024",
+      "image": "/bio1.jpg"
+    },
+    {
+      "id": 2,
+      "title": "Motion Graphics Projects",
+      "category": "02/MOTION",
+      "description": "Creative motion graphics projects crafted in Adobe After Effects — from kinetic typography to animated visual stories. Every frame intentional.",
+      "tags": ["After Effects", "Motion", "Design"],
+      "year": "2023–24",
+      "video": "https://res.cloudinary.com/dxo54wvbv/video/upload/v1779277896/Konvo_t9lg0v.mp4"
+
+    },
+    {
+      "id": 3,
+      "title": "Video Editing Portfolio",
+      "category": "03/VIDEO",
+      "description": "4 years of cinematic video editing across genres — reels, short films, and branded content. Storytelling through cuts, colour, and rhythm.",
+      "tags": ["After Effects", "Editing", "Storytelling"],
+      "year": "2020–24",
+      "image": "/videoedit.jpg"
+      
+    },
+    {
+      "id": 4,
+      "title": "Startup Competition — Winner",
+      "category": "04/STARTUP",
+      "description": "Conceptualised and pitched a startup idea that won a competition. Combining entrepreneurial thinking with a passion for solving real-world problems.",
+      "tags": ["Business", "Startup", "Strategy"],
+      "year": "2024",
+      "image": "/startup.png"
+    },
+    {
+      "id": 5,
+      "title": "Graphic Design Works",
+      "category": "05/DESIGN",
+      "description": "Visual design projects built with Canva and Photoshop — posters, social media content, and brand identity experiments that reflect aesthetic sensibility.",
+      "tags": ["Canva", "Photoshop", "Branding"],
+      "year": "2022–24",
+      "image": "/graphic1.jpg"
+    },
+    {
+      "id": 6,
+      "title": "Indian Temple Architecture Study",
+      "category": "06/RESEARCH",
+      "description": "Two years of deep study into Indian temple and cave architecture — Ellora, Ajanta, Khajuraho. Understanding the grammar of sacred space and sculpture.",
+      "tags": ["History", "Architecture", "Culture"],
+      "year": "2022–Present",
+      "image": "/temple_Sclupture.jpg"
+    }
+  ],
+  "interests": [
+    { "id": 1, "title": "Philosophy", "desc": "Eastern & Western — Stoicism, Advaita Vedanta, Existentialism. Philosophy is how I make sense of the world." },
+    { "id": 2, "title": "Indian Architecture", "desc": "Temple, cave, and sculpture traditions. Studying the visual language of ancient India." },
+    { "id": 3, "title": "Startups & Business", "desc": "Fascinated by ideas that scale. Entrepreneurship as a form of creativity." },
+    { "id": 4, "title": "Motion & Cinema", "desc": "Moving images have always spoken to me. Four years of editing taught me how stories breathe." }
+  ],
+"contact": {
+    "email": "aaditya.bhosale@example.com",
+    "location": "Nerul, Navi Mumbai, India",
+    "university": "ITM Skills University",
+    "socials": [
+      { "name": "LinkedIn", "url": "#" },
+      { "name": "Instagram", "url": "#" },
+      { "name": "GitHub", "url": "#" },
+      { "name": "Behance", "url": "#" }
+    ]
+  },
+  "learning": [
+    {
+      "id": 1,
+      "title": "Web Dev",
+      "category": "01/FRONTEND",
+      "tags": ["CSS", "JS", "GSAP"],
+      "image" : "/web.png"
+    },
+    {
+      "id": 2,
+      "title": "Motion Graphic",
+      "category": "02/MOTION",
+      "tags": ["After Effects"],
+      "video": "https://res.cloudinary.com/dxo54wvbv/video/upload/v1779278233/Zelio_wjftrb.mov"
+    },
+    {
+      "id": 3,
+      "title": "DSA",
+      "category": "03/EXPLORATION",
+      "tags": ["CPP", "LOGIC"],
+      "image": "/Terry_Dsa.jpg"
+    },
+    {
+      "id": 4,
+      "title": "Advanced Typography",
+      "category": "04/DESIGN",
+      "tags": ["Layouts", "Editorial"],
+      "image": "/typo.jpg"
+    }
+  ]
+}
+

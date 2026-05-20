@@ -1,0 +1,130 @@
+.skills-section {
+  padding: 5rem 2.5rem;
+  border-top: 1px solid var(--border);
+}
+
+.skills-section__header {
+  display: flex;
+  align-items: baseline;
+  gap: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.skills-section__label {
+  font-size: 0.68rem;
+  letter-spacing: 0.1em;
+  color: var(--ink-muted);
+  text-transform: uppercase;
+}
+
+.skills-section__title {
+  font-family: var(--font-display);
+  font-size: clamp(1.6rem, 3vw, 2.4rem);
+  font-weight: 700;
+  font-style: italic;
+}
+
+.skills-section__hint {
+  font-size: 0.65rem;
+  color: var(--ink-muted);
+  letter-spacing: 0.08em;
+  margin-bottom: 2rem;
+}
+
+/* Carousel track */
+.skills-carousel {
+  display: flex;
+  gap: 1.5rem;
+  overflow-x: auto;
+  padding-bottom: 1.5rem;
+  cursor: grab;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+  scrollbar-color: var(--ink-muted) transparent;
+}
+
+.skills-carousel--dragging {
+  cursor: grabbing;
+}
+
+.skills-carousel::-webkit-scrollbar {
+  height: 3px;
+}
+.skills-carousel::-webkit-scrollbar-track { background: transparent; }
+.skills-carousel::-webkit-scrollbar-thumb {
+  background: var(--ink-muted);
+  border-radius: 2px;
+}
+
+/* Skill card */
+.skill-card {
+  flex: 0 0 260px;
+  border: 1px solid var(--border);
+  padding: 2rem 1.75rem;
+  background: rgba(255,255,255,0.08);
+  transition: background 0.3s ease, transform 0.3s ease;
+  user-select: none;
+}
+
+.skill-card:hover {
+  background: rgba(26, 26, 24, 0.06);
+  transform: translateY(-3px);
+}
+
+.skill-card__num {
+  font-size: 0.65rem;
+  color: var(--ink-muted);
+  letter-spacing: 0.1em;
+  margin-bottom: 1.2rem;
+}
+
+.skill-card__title {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 1rem;
+}
+
+.skill-card__meta {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 1.5rem;
+}
+
+.skill-card__tools {
+  font-size: 0.65rem;
+  color: var(--ink-muted);
+  letter-spacing: 0.04em;
+}
+
+.skill-card__years {
+  font-size: 0.65rem;
+  color: var(--ink-muted);
+  letter-spacing: 0.04em;
+}
+
+.skill-card__bar {
+  width: 100%;
+  height: 1px;
+  background: var(--border);
+  position: relative;
+}
+
+.skill-card__bar-fill {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  background: var(--ink);
+  transition: width 1s ease;
+}
+
+@media (max-width: 600px) {
+  .skills-section {
+    padding: 3.5rem 1.5rem;
+  }
+  .skill-card {
+    flex: 0 0 220px;
+  }
+}
