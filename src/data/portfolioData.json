@@ -57,7 +57,8 @@
       "description": "Creative motion graphics projects crafted in Adobe After Effects — from kinetic typography to animated visual stories. Every frame intentional.",
       "tags": ["After Effects", "Motion", "Design"],
       "year": "2023–24",
-      "video": "https://res.cloudinary.com/dxo54wvbv/video/upload/v1779277896/Konvo_t9lg0v.mp4"
+      "video": "https://res.cloudinary.com/dxo54wvbv/video/upload/v1779277896/Konvo_t9lg0v.mp4",
+      "link" : "https://res.cloudinary.com/dxo54wvbv/video/upload/v1779277896/Konvo_t9lg0v.mp4"
 
     },
     {
@@ -86,7 +87,8 @@
       "description": "Visual design projects built with Canva and Photoshop — posters, social media content, and brand identity experiments that reflect aesthetic sensibility.",
       "tags": ["Canva", "Photoshop", "Branding"],
       "year": "2022–24",
-      "image": "/graphic1.jpg"
+      "image": "/graphic1.jpg",
+      "link": "https://drive.google.com/drive/folders/1BA1uNXcyVjuNtp8neyAvY9B8I9AdYBUp?usp=sharing"
     },
     {
       "id": 6,
@@ -105,7 +107,7 @@
     { "id": 4, "title": "Motion & Cinema", "desc": "Moving images have always spoken to me. Four years of editing taught me how stories breathe." }
   ],
 "contact": {
-    "email": "aaditya.bhosale@example.com",
+    "email": "aaditya03bho08@gmail.com",
     "location": "Nerul, Navi Mumbai, India",
     "university": "ITM Skills University",
     "socials": [

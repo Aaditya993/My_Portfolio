@@ -4,11 +4,21 @@ import './WorkCard.css';
 const WorkCard = ({ work, index }) => {
   const [hovered, setHovered] = useState(false);
 
+  // This function handles the click. If a link exists, it opens it in a new tab.
+  const handleClick = () => {
+    if (work.link) {
+      window.open(work.link, '_blank', 'noopener,noreferrer');
+    }
+  };
+
   return (
     <div
       className={`work-card ${hovered ? 'work-card--hovered' : ''}`}
       onMouseEnter={() => setHovered(true)}
       onMouseLeave={() => setHovered(false)}
+      onClick={handleClick}
+      style={{ cursor: work.link ? 'pointer' : 'default' }} 
+      /* Changes cursor to a pointer ONLY if it's clickable */
     >
       <div className="work-card__top">
         <span className="work-card__category mono">{work.category}</span>
@@ -17,8 +27,6 @@ const WorkCard = ({ work, index }) => {
 
       <div className="work-card__visual">
         <div className="work-card__visual-inner">
-          
-          {/* 1. If there is a video, show the video */}
           {work.video ? (
             <video 
               src={work.video} 
@@ -28,22 +36,15 @@ const WorkCard = ({ work, index }) => {
               playsInline 
               className="work-card__media" 
             />
-          ) : 
-          
-          /* 2. If there is no video but there is an image, show the image */
-          work.image ? (
+          ) : work.image ? (
             <img 
               src={work.image} 
               alt={work.title} 
               className="work-card__media" 
             />
-          ) : 
-          
-          /* 3. If neither exist, show the big number */
-          (
+          ) : (
             <span className="work-card__visual-num">{String(index + 1).padStart(2, '0')}</span>
           )}
-
         </div>
       </div>
 
@@ -58,9 +59,12 @@ const WorkCard = ({ work, index }) => {
         ))}
       </div>
 
-      <div className="work-card__cta mono">
-        View Project ↗
-      </div>
+      {/* This ensures "View Project ↗" ONLY shows up if you provided a link in the JSON */}
+      {work.link && (
+        <div className="work-card__cta mono">
+          View Project ↗
+        </div>
+      )}
     </div>
   );
 };
